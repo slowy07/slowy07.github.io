@@ -1,21 +1,27 @@
  [
+   {
+    "name": "Tutorial Kuning",
+    "nominal": 110000
+  },
   {
     "name": "Content microservice 1 dari google",
     "nominal": 100000
   },
-
   {
     "name": "software engineering",
     "nominal": 55000
   },
-  
   {
     "name": "Review Gleam",
     "nominal": 25000
   },
-    {
-    "name": "Tutorial Kuning",
-    "nominal": 15000
+  {
+    "name": "Tutorial Lean",
+    "nominal": 10000
+  },
+  {
+    "name": "Tutorial Git",
+    "nominal": 5000
   },
 
   {
@@ -42,10 +48,6 @@
   },
   {
     "name": "Java Springboot",
-    "nominal": 0
-  },
-  {
-    "name": "Tutorial C#",
     "nominal": 0
   },
   {
