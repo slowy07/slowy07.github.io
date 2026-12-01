@@ -1,5 +1,9 @@
  [
    {
+     "name": "Tutorial Leafmap",
+    "nominal": 500000
+   }, 
+   {
     "name": "Tutorial Kuning",
     "nominal": 350000
   },
