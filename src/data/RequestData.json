@@ -75,6 +75,14 @@
     "nominal": 0
   },
   {
+    "name": "Memori & Layout Data (C)",
+    "nominal": 0
+  },
+  {
+    "name": "Kompressi Data Dengan C",
+    "nominal": 0
+  },
+  {
     "name": "Buat Storage Engine Dengan Rust (Membership content)",
     "nominal": 0
   },
