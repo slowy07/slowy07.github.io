@@ -16,6 +16,10 @@
     "nominal": 55000
   },
   {
+    "name": "Tutorial Reverse Engineering",
+    "nominal": 50000
+  },
+  {
     "name": "Review Gleam",
     "nominal": 25000
   },
