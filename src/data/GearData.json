@@ -34,7 +34,7 @@
       "gear": "Operating System",
       "gearList": [
         {
-          "item": "Endeavour OS (Linux)",
+          "item": "Endeavour OS (Linux) With Cachy Kernel",
           "desc": "Based On Arch Linux With Cachyos Kernel For Better Performance",
           "type": ["OS"]
         },
@@ -50,13 +50,13 @@
       "gearList": [
         {
           "item": "BSPWM (Xorg)",
-          "desc": "im use bspwm for window manager while working",
+          "desc": "im use bspwm for window manager while streaming",
           "type": ["window manager"]
         },
         {
-          "item": "Vscodium",
-          "desc": "I Think more better than original vscode",
-          "type": ["IDE"]
+          "item": "Hyperland (Wayland)",
+          "desc": "im use hyprland with quickshell for window manager while working",
+          "type": ["window manager"]
         },
         {
           "item": "VIM (neovim)",
