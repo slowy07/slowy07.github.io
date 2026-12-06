@@ -11,7 +11,7 @@ export default function Hero() {
               <span className="stamp">Cyber / Brutal</span>
             </div>
             <p className="label-mono mb-4 text-[var(--cyan)]">Software / Systems / Research</p>
-            <h1 className="headline max-w-4xl text-[clamp(3rem,11vw,7.5rem)] text-[var(--fg)]">
+            <h1 className="headline max-w-4xl text-[clamp(3rem,11vw,7.5rem)] font-extrabold text-[var(--fg)]">
               {PROFILE.name}
             </h1>
             <p className="mt-6 max-w-xl font-mono text-sm uppercase tracking-[0.2em] text-[var(--yellow)]">
@@ -41,11 +41,6 @@ export default function Hero() {
           </div>
 
           <div className="grid gap-4">
-            <div className="panel p-5">
-              <p className="label-mono mb-3">Status</p>
-              <p className="text-2xl font-semibold tracking-tight text-[var(--green)]">{PROFILE.status}</p>
-              <p className="mt-2 font-mono text-xs text-[var(--muted)]">Available for interesting work</p>
-            </div>
             <div className="panel p-5">
               <p className="label-mono mb-3">Domain</p>
               <p className="text-lg font-medium text-[var(--fg)]">{PROFILE.domain}</p>
