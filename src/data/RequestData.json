@@ -101,5 +101,13 @@
   {
     "name": "Tutorial Lanjutan Bahasa assembly",
     "nominal": 0
+  },
+  {
+    "name": "Tutorial Matplotlib",
+    "nominal": 0
+  },
+  {
+    "name": "Tutorial seaborn",
+    "nominal": 0
   }
 ]
