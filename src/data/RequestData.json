@@ -109,5 +109,9 @@
   {
     "name": "Tutorial seaborn",
     "nominal": 0
+  },
+  {
+    "name": "Power of ten NASA coding guideline",
+    "nominal": 0
   }
 ]
