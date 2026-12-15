@@ -14,6 +14,54 @@ export default function Gear() {
           <p className="label-mono max-w-xs text-right">Hardware, software, daily drivers</p>
         </div>
 
+        <div className="mb-4 grid gap-4 md:grid-cols-5">
+          <figure className="panel-cut group relative flex flex-col overflow-hidden md:col-span-3">
+            <div className="relative aspect-[4/3] overflow-hidden border-b-2 border-[var(--line)] bg-[var(--surface)] md:aspect-auto md:min-h-[320px] md:flex-1">
+              <img
+                src="/photo1.png"
+                alt="Riced ThinkPad setup with terminal and tiling layout on screen"
+                loading="lazy"
+                className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+              />
+              <div
+                className="pointer-events-none absolute inset-0"
+                style={{
+                  background:
+                    "linear-gradient(to top, rgba(20,27,30,0.7), rgba(20,27,30,0) 55%), linear-gradient(135deg, rgba(103,176,232,0.12), rgba(196,127,213,0.08))",
+                }}
+              />
+              <span className="stamp absolute left-3 top-3 bg-[rgba(20,27,30,0.8)]">Setup 01</span>
+            </div>
+            <figcaption className="flex items-center justify-between gap-3 px-4 py-3">
+              <span className="font-mono text-xs uppercase tracking-[0.14em] text-[var(--fg)]">Daily driver</span>
+              <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-[var(--cyan)]">ThinkPad / Linux</span>
+            </figcaption>
+          </figure>
+
+          <figure className="panel-cut group relative flex flex-col overflow-hidden md:col-span-2">
+            <div className="relative aspect-[4/3] overflow-hidden border-b-2 border-[var(--line)] bg-[var(--surface)] md:aspect-auto md:min-h-[320px] md:flex-1">
+              <img
+                src="/photo2.png"
+                alt="Close-up of ThinkPad keyboard"
+                loading="lazy"
+                className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+              />
+              <div
+                className="pointer-events-none absolute inset-0"
+                style={{
+                  background:
+                    "linear-gradient(to top, rgba(20,27,30,0.7), rgba(20,27,30,0) 55%), linear-gradient(135deg, rgba(229,199,107,0.12), rgba(229,116,116,0.08))",
+                }}
+              />
+              <span className="stamp absolute left-3 top-3 bg-[rgba(20,27,30,0.8)]">Setup 02</span>
+            </div>
+            <figcaption className="flex items-center justify-between gap-3 px-4 py-3">
+              <span className="font-mono text-xs uppercase tracking-[0.14em] text-[var(--fg)]">Keyboard</span>
+              <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-[var(--yellow)]">Thock</span>
+            </figcaption>
+          </figure>
+        </div>
+
         <div className="grid gap-4 md:grid-cols-2">
           {GEAR.map((group, gi) => {
             const accent = ["var(--cyan)", "var(--yellow)", "var(--green)", "var(--magenta)", "var(--red)", "var(--blue)"][gi % 6];
