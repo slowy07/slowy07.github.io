@@ -16,12 +16,12 @@
     "nominal": 50000
   },
   {
-    "name": "Review Gleam",
-    "nominal": 25000
+    "name": "Tutorial Lean",
+    "nominal": 35000
   },
   {
-    "name": "Tutorial Lean",
-    "nominal": 10000
+    "name": "Review Gleam",
+    "nominal": 25000
   },
   {
     "name": "Tutorial Git",
