@@ -109,5 +109,9 @@
   {
     "name": "Power of ten NASA coding guideline",
     "nominal": 0
+  },
+  {
+    "name": "Tutorial Lua Lanjutan",
+    "nominal": 0
   }
 ]
